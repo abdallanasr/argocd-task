@@ -9,10 +9,6 @@ spec:
     repoURL: https://github.com/AdhamAyad/gitops-alert-operator.git
     targetRevision: main
     path: webserver
-    #directory:
-    #recurse: true
-    #include: '*.yaml'
-    #exclude: '*_test.yaml'
   destination:
     server: https://kubernetes.default.svc
     namespace: default
